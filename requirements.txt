@@ -1,4 +1,5 @@
 opencv-python
 numpy
 ultralytics
-pyttsx3
+easyocr
+
