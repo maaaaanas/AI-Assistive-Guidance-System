@@ -2,4 +2,6 @@ opencv-python
 numpy
 ultralytics
 easyocr
-
+flask
+flask-socketio
+eventlet
